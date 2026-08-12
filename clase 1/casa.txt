@@ -1,3 +1,7 @@
 planta
 silla
 mesa
+
+sillon
+pava
+vasos
